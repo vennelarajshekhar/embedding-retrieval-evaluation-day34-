@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "title": "Password Reset",
+        "content": "Employees can reset their password by clicking the Forgot Password option on the login page."
+    },
+    {
+        "id": 2,
+        "title": "Leave Policy",
+        "content": "Employees receive 20 days of annual leave each year."
+    },
+    {
+        "id": 3,
+        "title": "HR Contact",
+        "content": "Employees can contact the HR department through the company HR email."
+    },
+    {
+        "id": 4,
+        "title": "Payroll",
+        "content": "Employees can download their monthly salary slips from the employee portal."
+    },
+    {
+        "id": 5,
+        "title": "Work From Home",
+        "content": "Employees can request work from home through the HR portal."
+    }
+]

@@ -1,0 +1,26 @@
+Embedding Model Comparison
+==========================
+
+Evaluation Dataset:
+5 documents
+5 evaluation questions
+
+Model: all-MiniLM-L6-v2
+Top-1 Accuracy: 100.0%
+Top-3 Accuracy: 100.0%
+
+Model: all-mpnet-base-v2
+Top-1 Accuracy: 100.0%
+Top-3 Accuracy: 100.0%
+
+Conclusion:
+Both models achieved 100% Top-1 and Top-3 retrieval accuracy
+on the current 5-question evaluation dataset.
+
+Since both models performed equally well on this small dataset,
+all-MiniLM-L6-v2 is a practical choice because it is more
+lightweight for this project.
+
+Note:
+The evaluation dataset contains only 5 questions, so these
+results should not be considered a general benchmark.

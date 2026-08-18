@@ -1,0 +1,22 @@
+[
+    {
+        "question": "How can I change my password?",
+        "expected_document": "Password Reset"
+    },
+    {
+        "question": "How many vacation days do employees get?",
+        "expected_document": "Leave Policy"
+    },
+    {
+        "question": "How can I contact the HR department?",
+        "expected_document": "HR Contact"
+    },
+    {
+        "question": "Where can I download my salary slip?",
+        "expected_document": "Payroll"
+    },
+    {
+        "question": "How can I request work from home?",
+        "expected_document": "Work From Home"
+    }
+]
